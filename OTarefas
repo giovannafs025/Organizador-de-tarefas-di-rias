@@ -1,0 +1,21 @@
+#Organizador de tarefas diárias
+
+nome = input('Seja bem-vindo! Qual seu nome visitante?\n')
+
+print('Olá', nome, ', este é o organizador de tarefas diárias!')
+print('Será possível escrever até as 5 principais metas que precisa cumprir hoje.')
+print('Maravilha, vamos iniciar o trabalho... :)')
+
+a = input('Digite sua primeira tarefa: ')
+b = input('Digite sua segunda tarefa: ')
+c = input('Digite sua terceira tarefa: ')
+d = input('Digite sua quarta tarefa: ')
+e = input('Digite sua quinta tarefa: ')
+
+print('\n===== Suas tarefas de hoje =====')
+print(a)
+print(b)
+print(c)
+print(d)
+print(e)
+print('===============================')
